@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Flight Game</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<canvas id="c"></canvas>
+		<div id="hud">
+			<div>Speed: <span id="speed"></span></div>
+			<div>Altitude: <span id="altitude"></span></div>
+		</div>
+		<script type="importmap">
+			{
+				"imports": {
+					"three": "https://unpkg.com/three@0.138.0/build/three.module.js"
+				}
+			}
+		</script>
+		<script type="module" src="main.js"></script>
+		<audio src="jet_engine.wav" autoplay loop></audio>
+	</body>
+</html>
